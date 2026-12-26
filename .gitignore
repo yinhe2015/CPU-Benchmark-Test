@@ -18,6 +18,7 @@ Thumbs.db
 *.tmp
 .cache/
 
+# 编译输出
 test1
 test2
 a.out
